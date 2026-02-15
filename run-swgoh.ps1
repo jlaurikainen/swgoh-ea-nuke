@@ -1,4 +1,10 @@
-$GamePath = "D:\Games\EA\SWGoH\SWGoH.exe"
+param(
+    [string]$GamePath = $null
+)
+
+if ($null -eq $GamePath) {
+    exit
+}
 
 Start-Process -FilePath $GamePath
 
